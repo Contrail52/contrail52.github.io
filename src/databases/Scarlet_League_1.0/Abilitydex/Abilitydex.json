@@ -736,8 +736,8 @@
         "Description": "All of this Pok\u00e9mon's normal-type moves become flying-type."
     },
     "parental-bond": {
-        "Name": "",
-        "Description": ""
+        "Name": "Parental Bond",
+        "Description": "Any time this Pok\u00e9mon lands a melee attack, roll a d4. On a 4, this Pok\u00e9mon can deal an additional 10 typless damage."
     },
     "dark-aura": {
         "Name": "Dark Aura",
@@ -752,16 +752,16 @@
         "Description": "When this Pok\u00e9mon is in battle, the boost of Fairy Aura and Dark Aura abilities is reversed, Any applicable move type activated within 100 feet deals half damage instead of double."
     },
     "primordial-sea": {
-        "Name": "",
-        "Description": ""
+        "Name": "Primordial Sea",
+        "Description": "When this Pok\u00e9mon enters battle, the weather immediately changes to heavy rain so long as this Pok\u00e9mon remains on the field. In addition to the effects of light rain. All fire type moves are negated."
     },
     "desolate-land": {
-        "Name": "",
-        "Description": ""
+        "Name": "Desolate Land",
+        "Description": "When this Pok\u00e9mon enters battle, the weather immediately changes to extremely harsh sunlight so long as this Pok\u00e9mon remains on the field. In addition to the effects of harsh sunlight. All water type moves are negated."
     },
     "delta-stream": {
-        "Name": "",
-        "Description": ""
+        "Name": "Delta Stream",
+        "Description": "While this Pok\u00e9mon is in battle, weather-related abilities have no effect on the Pok\u00e9mon that have them. Additionally, all defensive weaknesses of the flying type are negated."
     },
     "stamina": {
         "Name": "Stamina",
@@ -836,12 +836,12 @@
         "Description": "This Pok\u00e9mon has a disguise which gives it a temporary HP boost equal to twice its level. When the temporary hit points fall to zero, the disguise breaks and requires a short rest to repair."
     },
     "battle-bond": {
-        "Name": "",
-        "Description": ""
+        "Name": "Battle Bond",
+        "Description": "Once per short rest, when this Pok\u00e9mon causes another Pok\u00e9mon to faint by using a damaging move, it may increase three unique stats by 2. The stats return to normal at the end of combat."
     },
     "power-construct": {
-        "Name": "",
-        "Description": ""
+        "Name": "Power Construct",
+        "Description": "When Zygarde is reduced to less than half of its maximum HP, it changes to Complete Forme and stays in that form, regardless of HP changes. It is fully healed of all status conditions, goes back to its maximum HP, and removes all levels of exhaustion from itself."
     },
     "corrosion": {
         "Name": "Corrosion",
@@ -932,12 +932,12 @@
         "Description": "When this Pok\u00e9mon damages a creature with a super effective move, it may roll the damage dice twice and use the higher result."
     },
     "intrepid-sword": {
-        "Name": "",
-        "Description": ""
+        "Name": "Intrepid Sword",
+        "Description": "This Pok\u00e9mon can give itself advantage on any attack a number of times equal to its proficiency bonus."
     },
     "dauntless-shield": {
-        "Name": "",
-        "Description": ""
+        "Name": "Dauntless Shield",
+        "Description": "This Pok\u00e9mon can inflict disadvantage on any attack a number of times equal to its proficiency bonus."
     },
     "libero": {
         "Name": "Libero",
@@ -1044,28 +1044,28 @@
         "Description": "When this Pok\u00e9mon enters the battlefield, it scatters a medicine that removes negative effects from allies as well as healing its allies by 1d6 + INT Modifier."
     },
     "transistor": {
-        "Name": "",
-        "Description": ""
+        "Name": "Transistor",
+        "Description": "Increase the damage of all Electric type moves this Pok\u00e9mon makes by one damage dice."
     },
     "dragons-maw": {
-        "Name": "",
-        "Description": ""
+        "Name": "Dragon's Maw",
+        "Description": "Increase the damage of all Dragon type moves this Pok\u00e9mon makes by one damage dice."
     },
     "chilling-neigh": {
-        "Name": "",
-        "Description": ""
+        "Name": "Chilling Neigh",
+        "Description": "Whenever this Pok\u00e9mon knocks out a target, increase its STAB bonus by +1 (Max: 5)."
     },
     "grim-neigh": {
-        "Name": "",
-        "Description": ""
+        "Name": "Grim Neigh",
+        "Description": "Whenever this Pok\u00e9mon knocks out a target, increase its STAB bonus by +1 (Max: 5)."
     },
     "as-one-glastrier": {
-        "Name": "",
-        "Description": ""
+        "Name": "As One (Glastrier)",
+        "Description": "This Pok\u00e9mon has both Unnerve and Chilling Neigh as abilities."
     },
     "as-one-spectrier": {
-        "Name": "",
-        "Description": ""
+        "Name": "As One (Spectrier)",
+        "Description": "This Pok\u00e9mon has both Unnerve and Grim Neigh as abilities."
     },
     "lingering-aroma": {
         "Name": "Lingering Aroma",
@@ -1132,28 +1132,28 @@
         "Description": "This Pok\u00e9mon cannot be inflicted with a negative status condition."
     },
     "vessel-of-ruin": {
-        "Name": "",
-        "Description": ""
+        "Name": "Vessel of Ruin",
+        "Description": "All attack rolls against this Pok\u00e9mon are lowered by 4."
     },
     "sword-of-ruin": {
-        "Name": "",
-        "Description": ""
+        "Name": "Sword of Ruin",
+        "Description": "This Pok\u00e9mon reduces the AC of all foes by 4."
     },
     "tablets-of-ruin": {
-        "Name": "",
-        "Description": ""
+        "Name": "Tablets of Ruin",
+        "Description": "This Pok\u00e9mon lowers the DC of all saving throws against enemy moves it's forced to make by 4."
     },
     "beads-of-ruin": {
-        "Name": "",
-        "Description": ""
+        "Name": "Beads of Ruin",
+        "Description": "This Pok\u00e9mon increases the DC of all saving throws on damaging moves its opponents make by 4. Anythin that boosts saving throws does no work on it."
     },
     "orichalcum-pulse": {
-        "Name": "",
-        "Description": ""
+        "Name": "Orichalcum Pulse",
+        "Description": "As long at Koraidon is on the field, the Harsh Sunlight weather condition will be in effect. Weather cannot by changed unless it is fighting a Pok\u00e9mon of a similar caliber."
     },
     "hadron-engine": {
-        "Name": "",
-        "Description": ""
+        "Name": "Hadron Engine",
+        "Description": "As long as Miraidon is on the field, the Electric Terrain condition will be in effect. Terrain cannot be changed unless it is fighting a Pok\u00e9mon of a similar caliber."
     },
     "opportunist": {
         "Name": "Opportunist",
@@ -1192,8 +1192,8 @@
         "Description": "This Pok\u00e9mon has mastery in one status inflicting move. It\u2019s status inflicting moves can ignore abilities if the Pok\u00e9mon has not used it\u2019s movement speed this turn."
     },
     "minds-eye": {
-        "Name": "",
-        "Description": ""
+        "Name": "Mind's Eye",
+        "Description": "This Pok\u00e9mon is able to hit Ghost type Pok\u00e9mon with Normal and Fighting type damage dealing moves. This Pok\u00e9mon cannot have its to-hit lowered by other Pok\u00e9mon and ignores the opponent's increases to AC."
     },
     "supersweet-syrup": {
         "Name": "Supersweet Syrup",
@@ -1204,28 +1204,28 @@
         "Description": "This Pok\u00e9mon can choose to restore the HP of an ally within 50 feet by 1d4 + CON modifier at the ends of each of its turns as a free action. At level 10, this increases to 2d4 + CON modifier. After being used 5 times, the user must take a level of exhaustion."
     },
     "toxic-chain": {
-        "Name": "",
-        "Description": ""
+        "Name": "Toxic Chain",
+        "Description": "When this Pok\u00e9mon lands an attack, roll a d10. On a result of 9 or 10, the target gains 2 levels of poison."
     },
     "embody-aspect": {
-        "Name": "",
-        "Description": ""
+        "Name": "Embody Aspect",
+        "Description": "When this Pok\u00e9mon terrastalizes, it gains a buff depending on what mask it is wearing. It gains +30 walking speed when wearing the Teal Mask, +40 temporary hit points while wearing the Wellspring Mask, +3 to hit while wearing the Hearthflame Mask, and +3 AC while wearing the Cornerstone Mask."
     },
     "tera-shift": {
-        "Name": "",
-        "Description": ""
+        "Name": "Tera Shift",
+        "Description": "When Terapagos enters the battle, it turns into its Terastal Form until the end of the battle."
     },
     "tera-shell": {
-        "Name": "",
-        "Description": ""
+        "Name": "Tera Shell",
+        "Description": "If this Pok\u00e9mon is at full health, the first damage dealt to it will become a resisted attack."
     },
     "teraform-zero": {
-        "Name": "",
-        "Description": ""
+        "Name": "Teraform Zero",
+        "Description": "As long as Terapagos is on the field, it neutralizes all weather and terrain effects."
     },
     "poison-puppeteer": {
-        "Name": "",
-        "Description": ""
+        "Name": "Poison Puppeteer",
+        "Description": "Pok\u00e9mon inflicted with poison by this Pok\u00e9mon also become confused."
     },
     "piercing-drill": {
         "Name": "",
