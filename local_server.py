@@ -3,33 +3,29 @@
 # user's default browser.
 # -- Contrail52
 
-
-import sys
-import threading
+import http.server
+import socketserver
 import webbrowser
-import time
-
-from http.server import HTTPServer, SimpleHTTPRequestHandler
-
-class CustomHandler(SimpleHTTPRequestHandler):
-    def send_error(self, code, message=None):
-        if code == 404:
-            with open("404.html") as html_file:
-                self.error_message_format = html_file.read()
-            SimpleHTTPRequestHandler.send_error(self, code, message)
-            
-def start_server():
-    httpd = HTTPServer(('localhost', 8080), CustomHandler)
-    httpd.serve_forever()
-
-server_thread = threading.Thread(target=start_server, args=())
-server_thread.start()
+import threading
+import sys
 
 url = 'http://localhost:8080/index.html'
-webbrowser.open_new(url)
 
-while True:
-    try:
-        time.sleep(1)
-    except KeyboardInterrupt:
-        sys.exit(0)
+def run():
+    handler = http.server.SimpleHTTPRequestHandler
+    global httpd
+    with socketserver.TCPServer(("", 8080), handler) as httpd:
+        httpd.serve_forever()
+
+def maintain():
+    webbrowser.open_new(url)
+    while True:
+        user_input = input()
+        if user_input.lower() == 'exit':
+            print('Shutting down!')
+            threading.Timer(0.1, httpd.shutdown).start()
+            break
+
+if __name__ == '__main__':
+    threading.Timer(1.0, maintain).start()
+    run()
