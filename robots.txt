@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /src/
+
+Sitemap: https://contrail52.github.io/sitemap.xml
