@@ -33,7 +33,7 @@
     },
     "static": {
         "Name": "Static",
-        "Description": "When this Pok\u00e9mon is hit byu a melee attack, roll a d4. On a result of 4, the attack takes an amount of electric damage equal to this Pok\u00e9mon's proficiency bonus."
+        "Description": "When this Pok\u00e9mon is hit by a melee attack, roll a d4. On a result of 4, the attacker takes an amount of electric damage equal to this Pok\u00e9mon's proficiency bonus."
     },
     "volt-absorb": {
         "Name": "Volt Absorb",

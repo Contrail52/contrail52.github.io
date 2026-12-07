@@ -1,7 +1,7 @@
 class Config {
 	constructor(config={}){
 		this.databasePath = "/src/databases/";
-		this.hash = "efbada457771fca043abd479b0081d21";
+		this.hash = "411f1574ccc8964fd37f3e8cf9438d21";
 		this.cache = true;
 	}
 }
